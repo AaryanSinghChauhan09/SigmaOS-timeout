@@ -58,11 +58,8 @@ fn main() -> ExitCode {
     let cmd = &positional[1..];
     match run_timeout(cmd, dur) {
         Ok(RunResult::Exited(code)) => {
-            if preserve {
-                ExitCode::from(code as u8)
-            } else {
-                ExitCode::from(code as u8)
-            }
+            let _ = preserve;
+            ExitCode::from(code as u8)
         }
         Ok(RunResult::TimedOut) => ExitCode::from(124),
         Err(e) => {
