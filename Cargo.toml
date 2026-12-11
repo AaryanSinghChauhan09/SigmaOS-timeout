@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-timeout"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS timeout — run a command with a time limit"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_timeout"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "timeout"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"

@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-timeout"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "timeout(1)-compatible utility"
+upstream = []
+
+[contract]
+provides = ["timeout"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "timeout integration tests green"
+next_milestone = "Maintained"
