@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - timeout(1)-compatible utility
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-timeout-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
