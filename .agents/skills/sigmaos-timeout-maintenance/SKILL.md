@@ -1,6 +1,6 @@
 ---
 name: sigmaos-timeout-maintenance
-description: Maintain SigmaOS-timeout (system): timeout(1)-compatible utility
+description: "Maintain SigmaOS-timeout (system): timeout(1)-compatible utility"
 ---
 
 # SigmaOS-timeout Maintenance & Parity Skill
