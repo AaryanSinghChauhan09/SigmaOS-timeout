@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  timeout
+- Provides:  `timeout`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
