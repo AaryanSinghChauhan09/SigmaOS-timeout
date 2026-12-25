@@ -23,7 +23,15 @@ cargo fmt --check
 
 ## Component notes
 
-- timeout(1)-compatible utility
+- timeout(1)-compatible utility — faithful port of GNU coreutils 9.4
+  `timeout.c` (614 lines): POSIX-order getopt `+k:s:v`, dtotimespec/xstrtod
+  duration parsing (s/m/h/d suffixes, 0 disables), fork/execvp child in its
+  own process group (unless --foreground), SIGALRM timer + SIGCHLD-driven
+  waitpid loop, cleanup-signal forwarding, kill-after escalation to SIGKILL,
+  preserve-status (forced on timed-out SIGKILL → self-SIGKILL → 137),
+  exit codes 124/125/126/127. Differential-verified vs GNU 9.4 (built from
+  source): ~150-case matrix + permutation/signal fuzz, zero diffs.
+  argv[0]-verbatim error prefixes (gnulib program_name semantics).
 
 ## Repository Skill
 
